@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {
+      "expect": { "stream": true },
+      "chunks": ["First", " few", " words", " never", " finished."],
+      "intervalMs": 180,
+      "disconnectAfter": 3
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "name": "streamstub",
+  "version": "1.0.0",
+  "description": "Replay OpenAI Responses and Chat Completions over a local HTTP server for repeatable client tests.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "repository": "github:InsolenceDev/streamstub",
+  "engines": { "node": ">=22.12" },
+  "exports": "./lib/server.js",
+  "bin": { "streamstub": "./bin/streamstub.js" },
+  "files": ["lib", "bin", "examples", "LICENSE"],
+  "scripts": {
+    "test": "node --test",
+    "test:browser": "node scripts/browser.js",
+    "build": "node scripts/build.js",
+    "dev": "npm run build && node scripts/serve.js"
+  },
+  "dependencies": {
+    "eventsource-parser": "4.1.4"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "esbuild": "0.28.2",
+    "lucide": "0.577.0",
+    "openai": "7.82.1",
+    "playwright-core": "1.66.1"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    { "status": 429, "retryAfterMs": 800 },
+    {
+      "delayMs": 240,
+      "intervalMs": 120,
+      "chunks": ["The", " build", " passed", " on", " retry", "."]
+    }
+  ]
+}

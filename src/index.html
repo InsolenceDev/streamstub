@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Reproduce rate limits, partial AI responses and streamed function calls. Build an OpenAI-compatible fixture in your browser and run it locally against your own client.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Streamstub · AI stream playground</title>
+<link rel="icon" href="./mark.svg">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<header><nav aria-label="Project"><div class="brand"><img src="./mark.svg" width="36" height="36" alt="">Streamstub</div><a class="source" href="https://github.com/InsolenceDev/streamstub">GitHub <i data-lucide="arrow-up-right"></i></a><button id="local"><i data-lucide="terminal"></i> Run locally</button></nav></header>
+<main>
+<div class="intro"><div><h1>Stream playground</h1><p>Test how your AI client handles retries, tool calls and dropped connections.</p></div>
+<button id="open"><i data-lucide="folder-open"></i> Open JSON or SSE</button><input hidden id="file" type="file" accept=".json,.sse,.txt"></div>
+<div id="notice" role="alert"></div>
+<div class="studio">
+<section class="setup">
+<h2><i data-lucide="braces"></i> Fixture</h2>
+<div class="presets" role="group" aria-label="Load an example">
+<button id="retry" aria-pressed="true"><i data-lucide="rotate-cw"></i> Retry 429</button>
+<button id="drop" aria-pressed="false"><i data-lucide="unplug"></i> Disconnect</button>
+<button id="tool" aria-pressed="false"><i data-lucide="wrench"></i> Tool call</button>
+</div>
+<div class="paper"><label for="editor">fixture.json</label><button id="format">Format</button></div>
+<textarea aria-label="Fixture JSON" id="editor" spellcheck="false" wrap="off" autocomplete="off" autocapitalize="off"></textarea>
+<div class="status"><span id="valid" role="status"></span><button id="save"><i data-lucide="download"></i> Save JSON</button></div>
+</section>
+<section class="monitor">
+<div class="bar"><h2><i data-lucide="activity"></i> Replay</h2><select id="api" aria-label="Default API"><option value="responses">Responses</option><option value="chat">Chat Completions</option></select></div>
+<div class="scope">
+<div class="output" id="output"></div>
+<div class="timeline" aria-hidden="true"><div id="bands"></div><div id="ticks"></div><div id="needle"></div></div>
+<div class="transport"><button id="play"><i data-lucide="play"></i> <span>Replay</span></button><button id="next" aria-label="Next event" title="Next event"><i data-lucide="step-forward"></i></button><span id="time"></span><select id="speed" aria-label="Playback speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option selected value="1">1×</option><option value="2">2×</option><option value="5">5×</option></select></div>
+</div>
+<div class="events"><h3 id="trace">Event log</h3><label><input type="checkbox" id="all"> Show protocol events</label></div>
+<div id="log" role="group" aria-labelledby="trace"></div>
+<div class="more"><button id="prev">Previous</button><span id="counter"></span><button id="more">Next</button></div>
+</section>
+</div>
+<p class="tip"><i data-lucide="info"></i><span>Select an event to inspect its payload. The preview uses the requested retry delay and runs entirely in your browser. Use <strong>Run locally</strong> to test a real client.</span></p>
+<noscript>Enable JavaScript for the local fixture editor.</noscript>
+</main>
+<footer><a href="https://github.com/InsolenceDev/streamstub#fixture-reference">Fixture reference</a><a href="./credits.txt">Credits</a><a href="https://insolencedev.github.io/">More tools by Insolence</a></footer>
+<dialog id="details" aria-labelledby="subject"><button id="close" aria-label="Close"><i data-lucide="x"></i></button><h2 id="subject"></h2><p id="explain"></p><pre tabindex="0" id="body"></pre><div class="actions"><span id="feedback" role="status"></span><button id="copy"><i data-lucide="copy"></i> Copy</button><button id="raw"><i data-lucide="download"></i> Save SSE</button></div></dialog>
+</body></html>

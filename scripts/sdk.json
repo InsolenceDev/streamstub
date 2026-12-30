@@ -1,0 +1,10 @@
+{
+  "steps": [
+    { "status": 429, "retryAfterMs": 30 },
+    {"chunks":["The build ", "passed on retry."],"expect":{"stream":true,"api":"responses"}},
+    {"chunks":["{\"branch\":","\"main\"}"],"tool":"get_build"},
+    {"chunks":["All ","checks passed."],"expect":{"api":"chat","stream":true}},
+    {"chunks":["OK"],"expect":{"stream":false,"api":"responses"}},
+    {"chunks":["OK"],"expect":{"stream":false,"api":"chat"}}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "steps": [
+    {
+      "tool": "get_build",
+      "chunks": ["{\"branch\":", "\"main\"}"],
+      "intervalMs": 300
+    },
+    { "chunks": ["All ", "checks ", "passed."] }
+  ]
+}
