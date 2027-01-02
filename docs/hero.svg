@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="streamstub — Local OpenAI Responses and Chat Completions stub for HTTP 429 retries, dropped SSE streams, and tool calls">
+  <defs>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="1200" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070d18" />
+      <stop offset="52%" stop-color="#0b1120" />
+      <stop offset="100%" stop-color="#07181d" />
+    </linearGradient>
+    <radialGradient id="glow-teal" cx="18%" cy="24%" r="52%">
+      <stop offset="0%" stop-color="#14b8a6" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="82%" cy="68%" r="46%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid-pat" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1" />
+    </pattern>
+    <pattern id="retry-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="3" />
+    </pattern>
+    <style>
+      .sans { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "Cascadia Code", Menlo, Consolas, monospace; }
+      .caret { animation: caretBlink 1.1s steps(2, start) infinite; }
+      .retry-pulse { animation: retryGlow 2.6s ease-in-out infinite; }
+      .playhead { animation: playheadSweep 4.2s linear infinite; }
+      .chunk-1 { animation: chunkPulse 4.2s ease-in-out infinite 0.0s; }
+      .chunk-2 { animation: chunkPulse 4.2s ease-in-out infinite 0.3s; }
+      .chunk-3 { animation: chunkPulse 4.2s ease-in-out infinite 0.6s; }
+      .chunk-4 { animation: chunkPulse 4.2s ease-in-out infinite 0.9s; }
+      .chunk-5 { animation: chunkPulse 4.2s ease-in-out infinite 1.2s; }
+      .chunk-6 { animation: chunkPulse 4.2s ease-in-out infinite 1.5s; }
+      .dot-amber { animation: dotBeat 2.2s ease-in-out infinite; }
+      .dot-teal { animation: dotBeat 2.2s ease-in-out infinite 0.9s; }
+      @keyframes caretBlink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
+      }
+      @keyframes retryGlow {
+        0%, 100% { opacity: 0.72; stroke-opacity: 0.6; }
+        50% { opacity: 1; stroke-opacity: 1; }
+      }
+      @keyframes playheadSweep {
+        0% { transform: translateX(0px); opacity: 0.95; }
+        88% { transform: translateX(518px); opacity: 0.95; }
+        100% { transform: translateX(518px); opacity: 0.25; }
+      }
+      @keyframes chunkPulse {
+        0%, 100% { opacity: 0.42; }
+        35%, 60% { opacity: 1; }
+      }
+      @keyframes dotBeat {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .caret, .retry-pulse, .playhead, .chunk-1, .chunk-2, .chunk-3, .chunk-4, .chunk-5, .chunk-6, .dot-amber, .dot-teal {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Dark card shell -->
+  <rect width="1200" height="340" rx="18" fill="url(#bg-grad)" />
+  <rect width="1200" height="340" rx="18" fill="url(#grid-pat)" />
+  <rect width="1200" height="340" rx="18" fill="url(#glow-teal)" />
+  <rect width="1200" height="340" rx="18" fill="url(#glow-amber)" />
+  <rect x="1" y="1" width="1198" height="338" rx="17" fill="none" stroke="#1e293b" stroke-width="2" />
+
+  <!-- Left brand column -->
+  <g transform="translate(44, 40)">
+    <!-- Emblem matching src/mark.svg -->
+    <g transform="scale(1.2)">
+      <rect width="40" height="40" rx="11" fill="#12343e" stroke="#2dd4bf" stroke-opacity="0.45" stroke-width="1.2" />
+      <path d="M8 27h4V13h4v14h4V13h4v14h4V13h4" stroke="#71eed0" stroke-linejoin="round" stroke-width="2.8" fill="none" />
+    </g>
+
+    <text x="64" y="19" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#5eead4">OPENAI RESPONSES &amp; CHAT STUB</text>
+    <text x="64" y="40" class="mono" font-size="12" font-weight="600" fill="#94a3b8">Node 22.12+ · Local HTTP · SSE · MIT</text>
+
+    <text x="0" y="106" class="sans" font-size="48" font-weight="800" letter-spacing="-1.2" fill="#f8fafc">streamstub</text>
+    <text x="0" y="138" class="sans" font-size="15.5" font-weight="500" fill="#cbd5e1">Deterministic local OpenAI stub for HTTP 429 retries,</text>
+    <text x="0" y="161" class="sans" font-size="15.5" font-weight="500" fill="#cbd5e1">dropped SSE streams, and chunked tool-call tests.</text>
+
+    <!-- Feature pills -->
+    <g class="mono" font-size="12" font-weight="600">
+      <rect x="0" y="184" width="242" height="30" rx="8" fill="#23190d" stroke="#f59e0b" stroke-opacity="0.55" />
+      <text x="121" y="203" text-anchor="middle" fill="#fde68a">HTTP 429 + Retry-After</text>
+
+      <rect x="254" y="184" width="242" height="30" rx="8" fill="#24111b" stroke="#fb7185" stroke-opacity="0.55" />
+      <text x="375" y="203" text-anchor="middle" fill="#fda4af">disconnectAfter: 3</text>
+
+      <rect x="0" y="224" width="242" height="30" rx="8" fill="#0b2624" stroke="#2dd4bf" stroke-opacity="0.55" />
+      <text x="121" y="243" text-anchor="middle" fill="#6ee7b7">streamstub run -- ...</text>
+
+      <rect x="254" y="224" width="242" height="30" rx="8" fill="#0e2236" stroke="#38bdf8" stroke-opacity="0.55" />
+      <text x="375" y="243" text-anchor="middle" fill="#7dd3fc">Offline Playground UI</text>
+    </g>
+  </g>
+
+  <!-- Right animated SSE + 429 retry telemetry card -->
+  <g transform="translate(572, 34)">
+    <rect x="0" y="0" width="584" height="264" rx="14" fill="#071419" stroke="#1f3b44" stroke-width="1.5" />
+    <text x="18" y="27" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#5eead4">LIVE REPLAY · POST /v1/responses</text>
+    <rect x="434" y="11" width="132" height="23" rx="11.5" fill="#0c2c28" stroke="#34d399" stroke-opacity="0.6" />
+    <text x="500" y="26.5" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#6ee7b7">2 STEPS · 1.64s</text>
+
+    <!-- Streamed text output display -->
+    <rect x="18" y="42" width="548" height="36" rx="8" fill="#0c2429" stroke="#1f4c56" />
+    <text x="32" y="65" class="mono" font-size="14.5" font-weight="600" fill="#f0fdfa">The build passed on retry.</text>
+    <rect class="caret" x="260" y="51" width="8" height="18" rx="1.5" fill="#5eead4" />
+    <text x="552" y="64" text-anchor="end" class="mono" font-size="11" fill="#5eead4">text/event-stream</text>
+
+    <!-- Timeline bar: 429 retry window + 6 SSE chunks -->
+    <rect x="18" y="88" width="548" height="54" rx="8" fill="#091b22" stroke="#1a3944" />
+    <!-- 429 backoff stripe block -->
+    <rect class="retry-pulse" x="28" y="96" width="232" height="24" rx="5" fill="#2a1d0d" stroke="#f59e0b" stroke-width="1.3" />
+    <rect x="28" y="96" width="232" height="24" rx="5" fill="url(#retry-hatch)" />
+    <text x="144" y="112" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fde68a">HTTP 429 · Retry-After 800ms</text>
+
+    <!-- 6 animated SSE text delta bars -->
+    <rect class="chunk-1" x="284" y="96" width="38" height="24" rx="4" fill="#14b8a6" />
+    <text x="303" y="112" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#042f2e">The</text>
+
+    <rect class="chunk-2" x="328" y="96" width="46" height="24" rx="4" fill="#14b8a6" />
+    <text x="351" y="112" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#042f2e">build</text>
+
+    <rect class="chunk-3" x="380" y="96" width="50" height="24" rx="4" fill="#2dd4bf" />
+    <text x="405" y="112" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#042f2e">passed</text>
+
+    <rect class="chunk-4" x="436" y="96" width="32" height="24" rx="4" fill="#2dd4bf" />
+    <text x="452" y="112" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#042f2e">on</text>
+
+    <rect class="chunk-5" x="474" y="96" width="46" height="24" rx="4" fill="#34d399" />
+    <text x="497" y="112" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#042f2e">retry</text>
+
+    <rect class="chunk-6" x="526" y="96" width="26" height="24" rx="4" fill="#6ee7b7" />
+    <text x="539" y="112" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#042f2e">.</text>
+
+    <!-- Animated sweep playhead -->
+    <g class="playhead">
+      <line x1="28" y1="92" x2="28" y2="124" stroke="#f8fafc" stroke-width="2" />
+      <polygon points="24,90 32,90 28,96" fill="#71eed0" />
+    </g>
+
+    <!-- Timeline labels -->
+    <text x="28" y="136" class="mono" font-size="10" fill="#94a3b8">0.00s</text>
+    <text x="256" y="136" text-anchor="middle" class="mono" font-size="10" fill="#fcd34d">0.80s retry</text>
+    <text x="392" y="136" text-anchor="middle" class="mono" font-size="10" fill="#5eead4">1.04s SSE deltas</text>
+    <text x="552" y="136" text-anchor="end" class="mono" font-size="10" fill="#6ee7b7">1.64s</text>
+
+    <!-- Event log rows -->
+    <g transform="translate(18, 150)">
+      <rect width="548" height="24" rx="5" fill="#0c1e26" stroke="#183340" />
+      <circle class="dot-amber" cx="14" cy="12" r="4" fill="#f59e0b" />
+      <text x="28" y="16" class="mono" font-size="11" fill="#94a3b8">0.000s</text>
+      <text x="86" y="16" class="mono" font-size="11" font-weight="700" fill="#fbbf24">HTTP 429</text>
+      <text x="166" y="16" class="mono" font-size="11" fill="#e2e8f0">Rate limit reached · retry-after-ms: 800</text>
+    </g>
+    <g transform="translate(18, 178)">
+      <rect width="548" height="24" rx="5" fill="#0c1e26" stroke="#183340" />
+      <circle cx="14" cy="12" r="4" fill="#38bdf8" />
+      <text x="28" y="16" class="mono" font-size="11" fill="#94a3b8">0.800s</text>
+      <text x="86" y="16" class="mono" font-size="11" font-weight="700" fill="#7dd3fc">POST /v1</text>
+      <text x="166" y="16" class="mono" font-size="11" fill="#e2e8f0">Retry #2 matched -> HTTP 200 stream</text>
+    </g>
+    <g transform="translate(18, 206)">
+      <rect width="548" height="24" rx="5" fill="#0c1e26" stroke="#183340" />
+      <circle class="dot-teal" cx="14" cy="12" r="4" fill="#34d399" />
+      <text x="28" y="16" class="mono" font-size="11" fill="#94a3b8">1.040s</text>
+      <text x="86" y="16" class="mono" font-size="11" font-weight="700" fill="#6ee7b7">SSE DONE</text>
+      <text x="166" y="16" class="mono" font-size="11" fill="#e2e8f0">6 chunks streamed · response.completed</text>
+    </g>
+
+    <text x="18" y="250" class="mono" font-size="11" fill="#94a3b8">$ streamstub run examples/retry.json -- node examples/client.js</text>
+  </g>
+
+  <!-- Footer strip -->
+  <text x="44" y="320" class="mono" font-size="12" fill="#64748b">github.com/InsolenceDev/streamstub · Loopback 127.0.0.1 · Browser Playground · MIT</text>
+</svg>

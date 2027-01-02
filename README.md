@@ -1,10 +1,31 @@
-# Streamstub
+<p align="center">
+  <img src="docs/hero.svg" alt="streamstub — Local OpenAI Responses and Chat Completions stub for HTTP 429 retries, dropped SSE streams, and tool calls" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/InsolenceDev/streamstub/actions/workflows/pages.yml">
+    <img src="https://github.com/InsolenceDev/streamstub/actions/workflows/pages.yml/badge.svg" alt="CI status" />
+  </a>
+  <a href="https://insolencedev.github.io/streamstub/">
+    <img src="https://img.shields.io/badge/live%20demo-playground-14b8a6?style=flat-square" alt="Live Playground" />
+  </a>
+  <a href="https://github.com/InsolenceDev/streamstub/releases/tag/v1.0.0">
+    <img src="https://img.shields.io/badge/release-v1.0.0-38bdf8?style=flat-square" alt="Release v1.0.0" />
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-34d399?style=flat-square" alt="MIT License" />
+  </a>
+</p>
 
 Test an AI client against a local HTTP server. Reproduce a rate limit, interrupt a response after three chunks, or stream a function call one argument fragment at a time. The included clients use the real OpenAI SDKs with a dummy key.
 
-[Open the playground](https://insolencedev.github.io/streamstub/) · [Example fixtures](examples/) · [Test runs](https://github.com/InsolenceDev/streamstub/actions/workflows/pages.yml)
+[Open the playground](https://insolencedev.github.io/streamstub/) · [Desktop preview](docs/preview.png) · [Mobile preview](docs/mobile.png) · [Example fixtures](examples/) · [Changelog](CHANGELOG.md) · [Security](SECURITY.md) · [Test runs](https://github.com/InsolenceDev/streamstub/actions/workflows/pages.yml)
 
-[![The playground shows a 429 response, a retry delay and the text returned on the next attempt.](docs/preview.png)](https://insolencedev.github.io/streamstub/)
+<p align="center">
+  <a href="https://insolencedev.github.io/streamstub/">
+    <img src="docs/demo.gif" alt="Recorded Streamstub browser playground stepping through HTTP 429 retries, streamed SSE deltas, protocol events, mid-stream disconnects, and function calls." width="900" />
+  </a>
+</p>
 
 ## Quick start
 
